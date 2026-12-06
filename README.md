@@ -1,4 +1,4 @@
-# Call the Bitcoin Number — 8 December 2026
+# btc-number-call-20261206
 
 One definite Bitcoin price call for 00:00 UTC on 8 December 2026, plus one sentence of reasoning. Entry text is generated deterministically by `main.py` (Python stdlib only, no network) and written to `entry.txt`.
 
